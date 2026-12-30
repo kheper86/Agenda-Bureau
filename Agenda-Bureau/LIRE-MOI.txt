@@ -1,0 +1,49 @@
+AGENDA BUREAU — Windows
+
+DÉMARRAGE
+1. Décompresse entièrement le ZIP dans un dossier de ton choix.
+2. Double-clique sur Demarrer.vbs.
+3. Dans les paramètres, onglet Agendas, donne un nom à ton agenda,
+   colle son adresse secrète iCal Google et choisis sa couleur.
+4. Clique sur Ajouter. Répète pour chaque agenda.
+5. Dans l’onglet Application, choisis Clair, Sombre ou Nuit.
+6. En mode Portable, crée un mot de passe de 8 caractères minimum,
+   confirme-le, puis clique sur Enregistrer.
+
+UTILISATION
+Les événements des agendas sont réunis par date pour les 30 prochains jours.
+Le nom et la couleur de l’agenda figurent sur chaque événement.
+La mise à jour est automatique toutes les 5 minutes pendant l’ouverture.
+Tu peux aussi cliquer sur Actualiser. La roue dentée ouvre les paramètres.
+Fais glisser le haut de la fenêtre pour déplacer l’application.
+Le bouton rond active ou désactive le maintien au premier plan.
+
+Dans les paramètres, sélectionne un agenda pour modifier son nom, sa couleur
+ou son lien. Laisse le champ du lien vide pour conserver le lien existant.
+Clique sur Modifier, puis sur Enregistrer. Retirer enlève l’agenda de l’application.
+
+MODE PORTABLE
+La configuration chiffrée est dans agenda.vault, à côté de l’application.
+Pour déplacer l’application, copie tout le dossier, y compris agenda.vault.
+Le mot de passe sera demandé à chaque démarrage. Garde-le en lieu sûr.
+Il n’existe pas de récupération du mot de passe. Sans lui, tu devras recréer
+la configuration à partir de tes liens Google.
+Le dossier doit permettre l’écriture pour enregistrer les changements.
+
+MODE WINDOWS
+Ce mode conserve la configuration dans ton profil Windows et la protège
+avec ton compte Windows. Il ne demande pas de mot de passe supplémentaire.
+Lors d’un changement de mode, l’application tente de supprimer l’ancienne
+configuration après avoir enregistré la nouvelle.
+
+LIENS GOOGLE
+Dans Google Calendar, ouvre Paramètres, sélectionne un agenda sous
+« Paramètres de mes agendas », puis « Intégrer l’agenda ».
+Copie « Adresse secrète au format iCal ». Répète pour chaque agenda.
+Ne partage pas ces liens. Certains agendas partagés ne proposent pas
+d’adresse secrète selon tes droits ou les règles de ton organisation.
+Les événements sont consultés en lecture seule.
+
+L’application utilise Windows PowerShell et .NET Framework, généralement
+présents sur Windows 10 et 11. Une connexion Internet est nécessaire.
+Si ton organisation bloque le démarrage des scripts, contacte son administrateur.
